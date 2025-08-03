@@ -9,11 +9,15 @@ package SOCK_Project.util;
 
 public class STOCK_API_Util {
     private static  String STOCK_API_HOST = "https://jmqqgphqcx.market.alicloudapi.com";
-    private static  String STOCK_Ranking_API = STOCK_API_HOST+"/finance/us-shares-ranking";
-    private static  String STOCK_Price_API = STOCK_API_HOST+"/finance/us-shares-price";
+    private static  String STOCK_Ranking_API = STOCK_API_HOST+"/finance/a-shares-ranking";
+    private static  String STOCK_Price_API = STOCK_API_HOST+"/finance/a-shares-price";
 
     public static String getStockApiHost() {
         return STOCK_API_HOST;
+    }
+
+    public static void setStockApiHost(String stockApiHost) {
+        STOCK_API_HOST = stockApiHost;
     }
 
     public static String getSTOCK_Ranking_API() {
@@ -30,9 +34,5 @@ public class STOCK_API_Util {
 
     public static void setSTOCK_Price_API(String STOCK_Price_API) {
         STOCK_API_Util.STOCK_Price_API = STOCK_Price_API;
-    }
-
-    public static void setStockApiHost(String stockApiHost) {
-        STOCK_API_HOST = stockApiHost;
     }
 }

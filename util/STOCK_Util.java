@@ -19,8 +19,16 @@ public class STOCK_Util {
      * HTTPclient实例,appcode,Content-Type
      */
     private  static final HttpClient client = HttpClient.newHttpClient();// 创建HttpClient实例
-    private static String appcode = "APPCODE "+"ca83260b49bb49b4ab005f34b68ad798";// 创建appcode
+    /**
+     * 替换成自己的APPCODE
+     */
+    private  static String preappcode="ca83260b49bb49b4ab005f34b68ad798" ;// 创建appcode,替换为自己的appcode
+    public   static String appcode = "APPCODE "+preappcode;// 创建appcode
     private  static final String Content_Type = "application/x-www-form-urlencoded; charset=UTF-8";// 创建Content_Type
+
+    public  String getAppcode() {
+        return appcode;
+    }
 
     /**
      * 构造函数
@@ -28,8 +36,8 @@ public class STOCK_Util {
     public STOCK_Util() {
     }
 
-    public STOCK_Util(String appcode) {
-        this.appcode = appcode;// 设置appcode
+    public STOCK_Util(String preappcode) {
+        this.preappcode = preappcode;// 设置appcode
     }
 
     /**
